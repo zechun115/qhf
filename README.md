@@ -2,6 +2,8 @@
 
 用 PyTorch 从零设计一个 CNN，在 CIFAR-10 上完成训练、验证与测试，并做若干对比实验。
 
+代码仓库：<https://github.com/zechun115/qhf/tree/homework3>（分支 `homework3`）
+
 ## 一、环境依赖
 
 - Python 3.13
