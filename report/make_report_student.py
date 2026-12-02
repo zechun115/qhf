@@ -42,6 +42,8 @@ S = {
                           alignment=TA_CENTER, textColor=GREY),
     "info": ParagraphStyle("info", fontName="Song", fontSize=10, leading=16,
                            alignment=TA_CENTER, textColor=INK, spaceBefore=4),
+    "repo": ParagraphStyle("repo", fontName="Song", fontSize=9.2, leading=14,
+                           alignment=TA_CENTER, textColor=GREY, spaceBefore=3),
     "h1": ParagraphStyle("h1", fontName="Hei", fontSize=12.5, leading=19,
                          textColor=THEME, spaceBefore=9, spaceAfter=5,
                          backColor=BAND, borderPadding=(4, 7, 4, 7),
@@ -179,7 +181,9 @@ def build():
     st.append(p("图像分类模型的设计与实现", "title"))
     st.append(p("—— CIFAR-10 数据集上的卷积神经网络实验", "sub"))
     st.append(p("邱浩峰　10245501462　　2026 年 11 月", "info"))
-    st.append(Spacer(1, 6))
+    st.append(p('代码与实验脚本：<link href="https://github.com/zechun115/qhf/tree/homework3" '
+                'color="#1F3B5C">github.com/zechun115/qhf</link>（分支 homework3）', "repo"))
+    st.append(Spacer(1, 9))
 
     # ===== 一、实验概述 =====
     st.append(p("一、实验概述", "h1"))
