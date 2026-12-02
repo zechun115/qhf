@@ -1,0 +1,4 @@
+data/cifar-10-batches-py/
+data/hf/
+__pycache__/
+*.pyc

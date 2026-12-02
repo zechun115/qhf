@@ -1,0 +1,26 @@
+设备: cpu
+
+======================================================================
+实验: main_improved
+======================================================================
+模型: improved  参数量: 1,180,490  增强: True
+epoch  1/15  lr 0.01000  train 1.6801/36.73%  val 1.5793/44.92%  *
+epoch  2/15  lr 0.00989  train 1.2980/52.59%  val 1.0643/61.10%  *
+epoch  3/15  lr 0.00957  train 1.1301/59.02%  val 0.9673/65.14%  *
+epoch  4/15  lr 0.00905  train 1.0236/63.18%  val 0.8577/68.88%  *
+epoch  5/15  lr 0.00835  train 0.9365/66.84%  val 0.7812/72.18%  *
+epoch  6/15  lr 0.00750  train 0.8637/69.52%  val 0.7022/75.14%  *
+epoch  7/15  lr 0.00655  train 0.8128/71.32%  val 0.6442/76.88%  *
+epoch  8/15  lr 0.00553  train 0.7631/73.24%  val 0.6553/76.88%
+epoch  9/15  lr 0.00448  train 0.7147/75.09%  val 0.6142/78.92%  *
+epoch 10/15  lr 0.00346  train 0.6754/76.49%  val 0.5707/80.50%  *
+epoch 11/15  lr 0.00251  train 0.6456/77.46%  val 0.5377/81.42%  *
+epoch 12/15  lr 0.00166  train 0.6121/78.79%  val 0.5029/82.42%  *
+epoch 13/15  lr 0.00096  train 0.5897/79.62%  val 0.5018/82.72%  *
+epoch 14/15  lr 0.00044  train 0.5790/79.79%  val 0.4883/83.62%  *
+epoch 15/15  lr 0.00012  train 0.5667/80.45%  val 0.4855/83.50%
+=> 测试准确率 82.76%  每类: plane:85 car:92 bird:68 cat:64 deer:82 dog:77 frog:90 horse:86 ship:91 truck:92
+  Grad-CAM 跳过: Output 0 of BackwardHookFunction is a view and is being modified inplace. This view was created inside a custom Function (or because an input was returned as-is) and the autograd logic to handle view+inplace would override the custom backward associated with the custom Function, leading to incorrect gradients. This behavior is forbidden. You can fix this by cloning the output of the custom Function.
+
+全部完成，总耗时 3441.7 秒
+结果: results/summary.json   图表: figures/
