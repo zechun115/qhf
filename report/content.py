@@ -12,6 +12,9 @@ from reportlab.platypus import KeepTogether, Paragraph, Spacer, Table, TableStyl
 from build_report import FIG, RES, S, data_table, fig, figure_block, load, p
 
 
+GITHUB = "https://github.com/zechun115/qhf/tree/homework4"
+
+
 def cover():
     """标题 + 课程/实验/姓名/学号 两行四列表格（与模板一致，无边框）。"""
     rows = [
@@ -29,7 +32,8 @@ def cover():
     ]))
     return [p("Seq2Seq 模型的设计与实现", "title"),
             p("—— 基于 Multi30k 的 RNN 与 Transformer 对比实验", "cap"),
-            Spacer(1, 10), t, Spacer(1, 4)]
+            p(f'代码：<link href="{GITHUB}">{GITHUB}</link>', "link"),
+            Spacer(1, 8), t, Spacer(1, 4)]
 
 
 def sec_purpose():
