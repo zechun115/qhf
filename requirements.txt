@@ -1,0 +1,10 @@
+# 作业四 Seq2Seq —— 依赖（CPU 环境即可）
+torch>=2.0
+numpy
+matplotlib
+sacrebleu>=2.3
+rouge-score
+bert-score
+transformers
+sacremoses
+tqdm
